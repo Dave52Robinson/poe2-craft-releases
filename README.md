@@ -16,6 +16,6 @@ Copyright (c) 2026 David Robinson. All rights reserved.
 
 You may install and run an unmodified official Windows build for personal use.
 You may not copy, redistribute, modify, reverse engineer, or resell the software.
-The full EULA is shown by the Windows installer and is included in the application.
+The full EULA is shown by the Windows installer and must be accepted in the application before use.
 
 This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
