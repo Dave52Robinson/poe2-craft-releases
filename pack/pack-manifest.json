@@ -1,0 +1,235 @@
+{
+  "copyright": "Copyright (c) 2026 David Robinson. All rights reserved.",
+  "packVersion": "1.0.1+20261226",
+  "gameVersion": "1.0.1",
+  "generatedAt": "2026-12-26T21:18:28.171Z",
+  "league": "Conquerors of Wraeclast",
+  "sources": [
+    "poe2wiki versions",
+    "poe.ninja index-state",
+    "GGG news RSS",
+    "RePoE PoE2"
+  ],
+  "files": {
+    "craft": "craft-data.json",
+    "guides": "guide-index.json",
+    "currencies": "currency-ids.json"
+  },
+  "notice": "Path of Exile game data belongs to Grinding Gear Games. Wiki extracts follow CC BY-NC 3.0. Maxroll titles and links are attributed and guide pages are not copied.",
+  "hash": "b06f42a1a62b0c1730ab8e27ad6a7a83bc2db5db8c0b55fe31990ed1fc38adc3",
+  "uniques": [
+    {
+      "name": "Ab Aeterno",
+      "class": "Boots"
+    },
+    {
+      "name": "Abyssus",
+      "class": "Helmet"
+    },
+    {
+      "name": "Adonia&#039;s Ego",
+      "class": "Wand"
+    },
+    {
+      "name": "Aegis Aurora",
+      "class": "Crest Shield"
+    },
+    {
+      "name": "Against the Darkness",
+      "class": "Jewel"
+    },
+    {
+      "name": "Agnar",
+      "class": "Two Hand Sword"
+    },
+    {
+      "name": "Ako&#039;s Answer",
+      "class": "Quarterstaff"
+    },
+    {
+      "name": "Alkem Eira",
+      "class": "Crest Shield"
+    },
+    {
+      "name": "Alpha&#039;s Howl",
+      "class": "Helmet"
+    },
+    {
+      "name": "Amor Mandragora",
+      "class": "Talisman"
+    },
+    {
+      "name": "Ancestral Arbalest",
+      "class": "Crossbow"
+    },
+    {
+      "name": "Andvarius",
+      "class": "Ring"
+    },
+    {
+      "name": "Anoint in Blood",
+      "class": "Tablet"
+    },
+    {
+      "name": "Apep&#039;s Supremacy",
+      "class": "Focus"
+    },
+    {
+      "name": "Apron of Emiran",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Arakaali&#039;s Gift",
+      "class": "Charm"
+    },
+    {
+      "name": "Arvil&#039;s Wheel",
+      "class": "Targe"
+    },
+    {
+      "name": "Ashcaller",
+      "class": "Wand"
+    },
+    {
+      "name": "Ashrend",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Asphyxia&#039;s Wrath",
+      "class": "Quiver"
+    },
+    {
+      "name": "Assailum",
+      "class": "Helmet"
+    },
+    {
+      "name": "Astramentis",
+      "class": "Amulet"
+    },
+    {
+      "name": "Atsak&#039;s Sight",
+      "class": "Helmet"
+    },
+    {
+      "name": "Atziri&#039;s Acuity",
+      "class": "Gloves"
+    },
+    {
+      "name": "Atziri&#039;s Contempt",
+      "class": "Spear"
+    },
+    {
+      "name": "Atziri&#039;s Disdain",
+      "class": "Helmet"
+    },
+    {
+      "name": "Atziri&#039;s Rule",
+      "class": "Staff"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Splendour",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Atziri&#039;s Step",
+      "class": "Boots"
+    },
+    {
+      "name": "Aurseize",
+      "class": "Gloves"
+    },
+    {
+      "name": "Beacon of Azis",
+      "class": "Amulet"
+    },
+    {
+      "name": "Beetlebite",
+      "class": "Boots"
+    },
+    {
+      "name": "Beira&#039;s Anguish",
+      "class": "Charm"
+    },
+    {
+      "name": "Belly of the Beast",
+      "class": "Body Armour"
+    },
+    {
+      "name": "Belmund&#039;s Bandolier",
+      "class": "Belt"
+    },
+    {
+      "name": "Belmund&#039;s Bane",
+      "class": "Dagger"
+    },
+    {
+      "name": "Benevolence",
+      "class": "One Hand Sword"
+    },
+    {
+      "name": "Berek&#039;s Grip",
+      "class": "Ring"
+    },
+    {
+      "name": "Berek&#039;s Pass",
+      "class": "Ring"
+    },
+    {
+      "name": "Berek&#039;s Respite",
+      "class": "Ring"
+    },
+    {
+      "name": "Beyond Reach",
+      "class": "Quiver"
+    },
+    {
+      "name": "Bijouborne",
+      "class": "Belt"
+    },
+    {
+      "name": "Birth of Fury",
+      "class": "Boots"
+    },
+    {
+      "name": "Birthright Buckle",
+      "class": "Belt"
+    }
+  ],
+  "status": {
+    "checkedAt": "2026-12-26T21:18:27.110Z",
+    "gameVersion": "1.0.1",
+    "league": "Conquerors of Wraeclast",
+    "sources": [
+      "poe2wiki versions",
+      "poe.ninja index-state",
+      "GGG news RSS",
+      "RePoE PoE2"
+    ],
+    "latestNews": "Improvements to Core Item Drops",
+    "repoeOk": true
+  }
+}

@@ -1,0 +1,3207 @@
+{
+  "copyright": "Copyright (c) 2026 David Robinson. All rights reserved.",
+  "meta": {
+    "generatedAt": "2026-12-26T21:18:27.993Z",
+    "sources": [
+      "https://maxroll.gg/poe2/sitemap.xml",
+      "https://mobalytics.gg/poe-2/builds",
+      "https://poe.ninja/poe2/builds"
+    ],
+    "notice": "Titles and links come from the public Maxroll sitemap. Guide pages are not fetched. Craft priorities stay a local index.",
+    "copyright": "Copyright (c) 2026 David Robinson. All rights reserved."
+  },
+  "guides": [
+    {
+      "id": "earthshatter-titan-build-guide",
+      "title": "Earthshatter Titan",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/earthshatter-titan-build-guide",
+      "className": "Warrior",
+      "ascendancy": "Titan",
+      "skills": [
+        "Earthshatter"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance",
+        "Attack Speed",
+        "Armour"
+      ],
+      "slots": {
+        "Gloves": {
+          "prefix": [
+            "maximum Life",
+            "Armour"
+          ],
+          "suffix": [
+            "Attack Speed",
+            "Cold Resistance",
+            "Strength"
+          ]
+        },
+        "Weapon": {
+          "prefix": [
+            "Physical Damage",
+            "Attack Speed"
+          ],
+          "suffix": [
+            "Critical",
+            "Strength"
+          ]
+        },
+        "default": {
+          "prefix": [
+            "maximum Life",
+            "Armour"
+          ],
+          "suffix": [
+            "Cold Resistance",
+            "Fire Resistance",
+            "Lightning Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "boneshatter-titan-leveling-guide",
+      "title": "Boneshatter Titan",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide",
+      "className": "Warrior",
+      "ascendancy": "Titan",
+      "skills": [
+        "Boneshatter"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Armour",
+        "Stun",
+        "Attack Speed"
+      ],
+      "slots": {
+        "Gloves": {
+          "prefix": [
+            "maximum Life",
+            "Armour"
+          ],
+          "suffix": [
+            "Attack Speed",
+            "Cold Resistance"
+          ]
+        },
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance",
+            "Fire Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-arrow-deadeye",
+      "title": "Lightning Arrow Deadeye",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [
+        "Lightning Arrow"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Evasion",
+        "Attack Speed",
+        "Lightning Damage"
+      ],
+      "slots": {
+        "Gloves": {
+          "prefix": [
+            "maximum Life",
+            "Evasion"
+          ],
+          "suffix": [
+            "Attack Speed",
+            "Cold Resistance"
+          ]
+        },
+        "default": {
+          "prefix": [
+            "maximum Life",
+            "Evasion"
+          ],
+          "suffix": [
+            "Cold Resistance",
+            "Lightning Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-minion-infernalist-build-guide",
+      "title": "Lightning Minion Infernalist",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-infernalist-build-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [
+        "Skeletal Warrior",
+        "Lightning"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Energy Shield",
+        "Minion",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "Gloves": {
+          "prefix": [
+            "maximum Life",
+            "Energy Shield"
+          ],
+          "suffix": [
+            "Cold Resistance",
+            "Cast Speed"
+          ]
+        },
+        "default": {
+          "prefix": [
+            "maximum Life",
+            "Energy Shield"
+          ],
+          "suffix": [
+            "Cold Resistance",
+            "Fire Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mobalytics-warrior-builds",
+      "title": "Mobalytics Warrior builds",
+      "source": "mobalytics",
+      "url": "https://mobalytics.gg/poe-2/warrior-builds",
+      "className": "Warrior",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Armour",
+        "Attack Speed"
+      ],
+      "slots": {
+        "Gloves": {
+          "prefix": [
+            "maximum Life",
+            "Armour"
+          ],
+          "suffix": [
+            "Attack Speed",
+            "Cold Resistance"
+          ]
+        },
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "charged-slash-eviscerate-knight-build-guide",
+      "title": "Charged Slash Eviscerate Knight Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/charged-slash-eviscerate-knight-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shrapnel-and-dart-trap-infiltrator-build-guide",
+      "title": "Shrapnel And Dart Trap Infiltrator Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/shrapnel-and-dart-trap-infiltrator-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "stormblast-bolts-tactician",
+      "title": "Stormblast Bolts Tactician",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/stormblast-bolts-tactician",
+      "className": "Mercenary",
+      "ascendancy": "Tactician",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-minion-acolyte-of-chayula-build-guide",
+      "title": "Lightning Minion Acolyte Of Chayula Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "minion-army-acolyte-of-chayula-build-guide",
+      "title": "Minion Army Acolyte Of Chayula Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "flameblast-oil-grenade-gemling-build-guide",
+      "title": "Flameblast Oil Grenade Gemling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/flameblast-oil-grenade-gemling-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "poisonburst-arrow-acolyte-of-chayula-build-guide",
+      "title": "Poisonburst Arrow Acolyte Of Chayula Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gemling-legionnaire-twister-build-guide",
+      "title": "Gemling Legionnaire Twister Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hollow-focus-storm-wave-martial-artist-build-guide",
+      "title": "Hollow Focus Storm Wave Martial Artist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hollow-form-whirling-assault-martial-artist-build-guide",
+      "title": "Hollow Form Whirling Assault Martial Artist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/hollow-form-whirling-assault-martial-artist-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "minion-army-spirit-walker-build-guide",
+      "title": "Minion Army Spirit Walker Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "whirling-assault-martial-artist-build-guide",
+      "title": "Whirling Assault Martial Artist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spirit-walker-twisters",
+      "title": "Spirit Walker Twisters",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spirit-walker-twisters",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "disciple-of-varashta-minion-build-guide",
+      "title": "Disciple Of Varashta Minion Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skeletal-sniper-shaman-build-guide",
+      "title": "Skeletal Sniper Shaman Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/skeletal-sniper-shaman-build-guide",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "minion-army-shaman-build-guide",
+      "title": "Minion Army Shaman Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-shaman-build-guide",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "disciple-of-varashta-plant-build-guide",
+      "title": "Disciple Of Varashta Plant Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-plant-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "demon-calamity-bear-shaman-build-guide",
+      "title": "Demon Calamity Bear Shaman Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/demon-calamity-bear-shaman-build-guide",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cold-minion-shaman-build-guide",
+      "title": "Cold Minion Shaman Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/cold-minion-shaman-build-guide",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-minion-shaman-build-guide",
+      "title": "Lightning Minion Shaman Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-shaman-build-guide",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "walking-calamity-shaman-build-guide",
+      "title": "Walking Calamity Shaman Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/walking-calamity-shaman-build-guide",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "the-shapeshift-druid-leveling-guide",
+      "title": "The Shapeshift Druid Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/the-shapeshift-druid-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spiral-volley-pathfinder-build-guide",
+      "title": "Spiral Volley Pathfinder Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spiral-volley-pathfinder-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "permafrost-bolt-witchhunter-build-guide",
+      "title": "Permafrost Bolt Witchhunter Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "poisonburst-arrow-pathfinder",
+      "title": "Poisonburst Arrow Pathfinder",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ice-nova-snap-chronomancer-build-guide",
+      "title": "Ice Nova Snap Chronomancer Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/ice-nova-snap-chronomancer-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skeletal-sniper-lich-build-guide",
+      "title": "Skeletal Sniper Lich Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/skeletal-sniper-lich-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mortar-cannon-tactician-build-guide",
+      "title": "Mortar Cannon Tactician Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/mortar-cannon-tactician-build-guide",
+      "className": "Mercenary",
+      "ascendancy": "Tactician",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-arrow-deadeye-leveling-build-guide",
+      "title": "Lightning Arrow Deadeye Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye-leveling-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "essence-drain-lich-build-guide",
+      "title": "Essence Drain Lich Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spear-huntress-leveling-guide",
+      "title": "Spear Huntress Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spear-huntress-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "storm-mage-lich-build-guide",
+      "title": "Storm Mage Lich Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/storm-mage-lich-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-spear-amazon",
+      "title": "Lightning Spear Amazon",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon",
+      "className": "Huntress",
+      "ascendancy": "Amazon",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "minion-army-lich-build-guide",
+      "title": "Minion Army Lich Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-lich-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "minion-army-infernalist-build-guide",
+      "title": "Minion Army Infernalist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skeletal-sniper-infernalist-build-guide",
+      "title": "Skeletal Sniper Infernalist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/skeletal-sniper-infernalist-build-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frost-mage-infernalist-build-guide",
+      "title": "Frost Mage Infernalist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/frost-mage-infernalist-build-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "storm-mage-infernalist-build-guide",
+      "title": "Storm Mage Infernalist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/storm-mage-infernalist-build-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tempest-flurry-invoker-leveling-guide",
+      "title": "Tempest Flurry Invoker Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/tempest-flurry-invoker-leveling-guide",
+      "className": "Monk",
+      "ascendancy": "Invoker",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cold-snap-frostbolt-stormweaver-leveling-guide",
+      "title": "Cold Snap Frostbolt Stormweaver Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/cold-snap-frostbolt-stormweaver-leveling-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "grenade-mercenary-leveling-guide",
+      "title": "Grenade Mercenary Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/grenade-mercenary-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rain-of-arrows-master-at-arms",
+      "title": "Rain Of Arrows Master At Arms",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/rain-of-arrows-master-at-arms",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shield-wall-smith-of-kitava-leveling-guide",
+      "title": "Shield Wall Smith Of Kitava Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/shield-wall-smith-of-kitava-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "galvanic-rounds-deadeye",
+      "title": "Galvanic Rounds Deadeye",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/galvanic-rounds-deadeye",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eclipse-blade-of-night-assassin",
+      "title": "Eclipse Blade Of Night Assassin",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/eclipse-blade-of-night-assassin",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cyclone-invoker-build-guide",
+      "title": "Cyclone Invoker Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/cyclone-invoker-build-guide",
+      "className": "Monk",
+      "ascendancy": "Invoker",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "freezing-trap-infiltrator",
+      "title": "Freezing Trap Infiltrator",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/freezing-trap-infiltrator",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "earthquake-titan-twink-leveling-guide",
+      "title": "Earthquake Titan Twink Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/earthquake-titan-twink-leveling-guide",
+      "className": "Warrior",
+      "ascendancy": "Titan",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sandstorm-knight-build-guide",
+      "title": "Sandstorm Knight Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/sandstorm-knight-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eviscerate-master-at-arms-build-guide",
+      "title": "Eviscerate Master At Arms Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "the-dagger-shadow-leveling-guide",
+      "title": "The Dagger Shadow Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "thorns-ritualist",
+      "title": "Thorns Ritualist",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/thorns-ritualist",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twister-deadeye-build-guide",
+      "title": "Twister Deadeye Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twister-deadeye-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "infernal-legion-acolyte-of-chayula",
+      "title": "Infernal Legion Acolyte Of Chayula",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glacial-lance-deadeye",
+      "title": "Glacial Lance Deadeye",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oil-barrage-martial-artist-build-guide",
+      "title": "Oil Barrage Martial Artist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glacial-cascade-monk-leveling-build-guide",
+      "title": "Glacial Cascade Monk Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/glacial-cascade-monk-leveling-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "supporting-fire-tactician-build-guide",
+      "title": "Supporting Fire Tactician Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/supporting-fire-tactician-build-guide",
+      "className": "Mercenary",
+      "ascendancy": "Tactician",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
+      "title": "Frostbolt Cast On Crit Comet Disciple Of Varashta Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "falling-thunder-martial-artist-build-guide",
+      "title": "Falling Thunder Martial Artist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "companion-spirit-walker-build-guide",
+      "title": "Companion Spirit Walker Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/companion-spirit-walker-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "grim-pillars-spell-totem-oracle-build-guide",
+      "title": "Grim Pillars Spell Totem Oracle Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/grim-pillars-spell-totem-oracle-build-guide",
+      "className": "Druid",
+      "ascendancy": "Oracle",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oil-grenade-witchhunter-build-guide",
+      "title": "Oil Grenade Witchhunter Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/oil-grenade-witchhunter-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "blasphemy-cursebot-lich-endgame-build-guide",
+      "title": "Blasphemy Cursebot Lich Endgame Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/blasphemy-cursebot-lich-endgame-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "storm-wave-monk-leveling-build-guide",
+      "title": "Storm Wave Monk Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/storm-wave-monk-leveling-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "infernal-legion-lich-build-guide",
+      "title": "Infernal Legion Lich Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/infernal-legion-lich-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbolt-cast-on-crit-comet-oracle",
+      "title": "Frostbolt Cast On Crit Comet Oracle",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
+      "className": "Druid",
+      "ascendancy": "Oracle",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arc-stormweaver-build-guide",
+      "title": "Arc Stormweaver Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/arc-stormweaver-build-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cold-spark-pathfinder-build-guide",
+      "title": "Cold Spark Pathfinder Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/cold-spark-pathfinder-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lunar-assault-werewolf-oracle-build-guide",
+      "title": "Lunar Assault Werewolf Oracle Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lunar-assault-werewolf-oracle-build-guide",
+      "className": "Druid",
+      "ascendancy": "Oracle",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "entangle-oracle-build-guide",
+      "title": "Entangle Oracle Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide",
+      "className": "Druid",
+      "ascendancy": "Oracle",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spiral-volley-poison-pathfinder",
+      "title": "Spiral Volley Poison Pathfinder",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spiral-volley-poison-pathfinder",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spiral-volley-deadeye-build-guide",
+      "title": "Spiral Volley Deadeye Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spiral-volley-deadeye-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "explosive-grenade-gas-grenade-huntress-leveling-build-guide",
+      "title": "Explosive Grenade Gas Grenade Huntress Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-huntress-leveling-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "explosive-grenade-gas-grenade-ranger-leveling-build-guide",
+      "title": "Explosive Grenade Gas Grenade Ranger Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-ranger-leveling-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbolt-cast-on-crit-comet-chronomancer-build-guide",
+      "title": "Frostbolt Cast On Crit Comet Chronomancer Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-chronomancer-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
+      "title": "Explosive Grenade Gas Grenade Mercenary Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-essence-drain-lich-leveling-guide",
+      "title": "Twink Essence Drain Lich Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-essence-drain-lich-leveling-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shield-wall-warbringer-build-guide",
+      "title": "Shield Wall Warbringer Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide",
+      "className": "Warrior",
+      "ascendancy": "Warbringer",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doedres-undoing-lich-endgame-build-guide",
+      "title": "Doedres Undoing Lich Endgame Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/doedres-undoing-lich-endgame-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "essence-drain-lich-leveling-build-guide",
+      "title": "Essence Drain Lich Leveling Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shield-wall-titan-endgame-build-guide",
+      "title": "Shield Wall Titan Endgame Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/shield-wall-titan-endgame-build-guide",
+      "className": "Warrior",
+      "ascendancy": "Titan",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ember-fusillade-blood-mage-build-guide",
+      "title": "Ember Fusillade Blood Mage Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/ember-fusillade-blood-mage-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "galvanic-shards-witchhunter-build-guide",
+      "title": "Galvanic Shards Witchhunter Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/galvanic-shards-witchhunter-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "galvanic-shards-deadeye-build-guide",
+      "title": "Galvanic Shards Deadeye Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/galvanic-shards-deadeye-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ice-shot-deadeye-build-guide",
+      "title": "Ice Shot Deadeye Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-spear-bleed-blood-mage-endgame-build-guide",
+      "title": "Lightning Spear Bleed Blood Mage Endgame Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-bleed-blood-mage-endgame-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frost-mage-lich-build-guide",
+      "title": "Frost Mage Lich Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/frost-mage-lich-build-guide",
+      "className": "Witch",
+      "ascendancy": "Lich",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frostbolt-cast-on-crit-comet-stormweaver-endgame-build-guide",
+      "title": "Frostbolt Cast On Crit Comet Stormweaver Endgame Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-stormweaver-endgame-build-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ice-shot-amazon-build-guide",
+      "title": "Ice Shot Amazon Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/ice-shot-amazon-build-guide",
+      "className": "Huntress",
+      "ascendancy": "Amazon",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "galvanic-shards-amazon-build-guide",
+      "title": "Galvanic Shards Amazon Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/galvanic-shards-amazon-build-guide",
+      "className": "Huntress",
+      "ascendancy": "Amazon",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "boneshatter-smith-of-kitava-build-guide",
+      "title": "Boneshatter Smith Of Kitava Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/boneshatter-smith-of-kitava-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glacial-bolt-amazon-build-guide",
+      "title": "Glacial Bolt Amazon Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/glacial-bolt-amazon-build-guide",
+      "className": "Huntress",
+      "ascendancy": "Amazon",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gas-arrow-amazon-build-guide",
+      "title": "Gas Arrow Amazon Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/gas-arrow-amazon-build-guide",
+      "className": "Huntress",
+      "ascendancy": "Amazon",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bleed-rake-amazon-build-guide",
+      "title": "Bleed Rake Amazon Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/bleed-rake-amazon-build-guide",
+      "className": "Huntress",
+      "ascendancy": "Amazon",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "boneshatter-smith-of-kitava-leveling-guide",
+      "title": "Boneshatter Smith Of Kitava Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/boneshatter-smith-of-kitava-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shattering-palm-invoker-build-guide",
+      "title": "Shattering Palm Invoker Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/shattering-palm-invoker-build-guide",
+      "className": "Monk",
+      "ascendancy": "Invoker",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-warrior-leveling-guide",
+      "title": "Twink Warrior Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-warrior-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-lightning-arrow-deadeye-leveling-guide",
+      "title": "Twink Lightning Arrow Deadeye Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-lightning-arrow-deadeye-leveling-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "detonate-dead-blood-mage-build-guide",
+      "title": "Detonate Dead Blood Mage Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/detonate-dead-blood-mage-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-ice-strike-invoker-leveling-guide",
+      "title": "Twink Ice Strike Invoker Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-ice-strike-invoker-leveling-guide",
+      "className": "Monk",
+      "ascendancy": "Invoker",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-spark-stormweaver-leveling-guide",
+      "title": "Twink Spark Stormweaver Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-spark-stormweaver-leveling-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sunder-totem-titan-build-guide",
+      "title": "Sunder Totem Titan Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/sunder-totem-titan-build-guide",
+      "className": "Warrior",
+      "ascendancy": "Titan",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gas-arrow-acolyte-of-chayula-leveling-guide",
+      "title": "Gas Arrow Acolyte Of Chayula Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/gas-arrow-acolyte-of-chayula-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "poison-gas-arrow-acolyte-of-chayula-build-guide",
+      "title": "Poison Gas Arrow Acolyte Of Chayula Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/poison-gas-arrow-acolyte-of-chayula-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-skeletal-arsonist-infernalist-leveling-guide",
+      "title": "Twink Skeletal Arsonist Infernalist Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-skeletal-arsonist-infernalist-leveling-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hammer-of-the-gods-titan-build-guide",
+      "title": "Hammer Of The Gods Titan Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/hammer-of-the-gods-titan-build-guide",
+      "className": "Warrior",
+      "ascendancy": "Titan",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "flicker-strike-invoker-build-guide",
+      "title": "Flicker Strike Invoker Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/flicker-strike-invoker-build-guide",
+      "className": "Monk",
+      "ascendancy": "Invoker",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "poisonous-concoction-pathfinder-build-guide",
+      "title": "Poisonous Concoction Pathfinder Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/poisonous-concoction-pathfinder-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "archmage-spark-stormweaver-build-guide",
+      "title": "Archmage Spark Stormweaver Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/archmage-spark-stormweaver-build-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "explosive-shot-witchhunter-build-guide",
+      "title": "Explosive Shot Witchhunter Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/explosive-shot-witchhunter-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twink-explosive-grenade-mercenary-leveling-guide",
+      "title": "Twink Explosive Grenade Mercenary Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/twink-explosive-grenade-mercenary-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tempest-flurry-gemling-legionnaire-build-guide",
+      "title": "Tempest Flurry Gemling Legionnaire Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/tempest-flurry-gemling-legionnaire-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gas-arrow-pathfinder-leveling-guide",
+      "title": "Gas Arrow Pathfinder Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/gas-arrow-pathfinder-leveling-guide",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "poison-gas-arrow-pathfinder-build-guide",
+      "title": "Poison Gas Arrow Pathfinder Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/poison-gas-arrow-pathfinder-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Pathfinder",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fireball-blood-mage-build-guide",
+      "title": "Fireball Blood Mage Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/fireball-blood-mage-build-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spark-lightning-conduit-stormweaver",
+      "title": "Spark Lightning Conduit Stormweaver",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spark-lightning-conduit-stormweaver",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "explosive-shot-deadeye-build-guide",
+      "title": "Explosive Shot Deadeye Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/explosive-shot-deadeye-build-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fireball-chronomancer-leveling-guide",
+      "title": "Fireball Chronomancer Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/fireball-chronomancer-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "deadeye-gas-arrow-leveling-guide",
+      "title": "Deadeye Gas Arrow Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/deadeye-gas-arrow-leveling-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bombarding-minions-infernalist-build-guide",
+      "title": "Bombarding Minions Infernalist Build Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/bombarding-minions-infernalist-build-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fireball-stormweaver-leveling-guide",
+      "title": "Fireball Stormweaver Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/fireball-stormweaver-leveling-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "corrupting-cry-warbringer-guide",
+      "title": "Corrupting Cry Warbringer Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/corrupting-cry-warbringer-guide",
+      "className": "Warrior",
+      "ascendancy": "Warbringer",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spark-archmage-stormweaver-leveling-guide",
+      "title": "Spark Archmage Stormweaver Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/spark-archmage-stormweaver-leveling-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gas-grenade-gemling-legionnaire-guide",
+      "title": "Gas Grenade Gemling Legionnaire Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/gas-grenade-gemling-legionnaire-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gas-grenade-deadeye-leveling-guide",
+      "title": "Gas Grenade Deadeye Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/gas-grenade-deadeye-leveling-guide",
+      "className": "Ranger",
+      "ascendancy": "Deadeye",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fireball-blood-mage-leveling-guide",
+      "title": "Fireball Blood Mage Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/fireball-blood-mage-leveling-guide",
+      "className": "",
+      "ascendancy": "",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "boneshatter-warbringer-leveling-guide",
+      "title": "Boneshatter Warbringer Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/boneshatter-warbringer-leveling-guide",
+      "className": "Warrior",
+      "ascendancy": "Warbringer",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cast-on-freeze-comet-stormweaver-leveling-guide",
+      "title": "Cast On Freeze Comet Stormweaver Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/cast-on-freeze-comet-stormweaver-leveling-guide",
+      "className": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    },
+    {
+      "id": "minion-army-infernalist-leveling-guide",
+      "title": "Minion Army Infernalist Leveling Guide",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-leveling-guide",
+      "className": "Witch",
+      "ascendancy": "Infernalist",
+      "skills": [],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      }
+    }
+  ]
+}
