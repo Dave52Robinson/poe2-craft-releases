@@ -1,0 +1,11 @@
+{
+  "payload": {
+    "adsEnabled": false,
+    "donateUrl": "",
+    "issuedAt": "2026-12-27T03:32:40.001Z",
+    "mode": "beta_free",
+    "note": "Free tool. Donations are optional. No features are sold."
+  },
+  "signature": "iDjrCEdn_chGXq1uYNDUIty9cSHOg29-REhGqEDJDpeXCpHAg53nfrujYkVUZoKPV3w9tdQKIeUncgsH0Ic2Bg",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAf518EATbBgKZXDYYnxB/lLeGrSf7UccWQ+er6CK1Rfs=\n-----END PUBLIC KEY-----\n"
+}
