@@ -1,6 +1,6 @@
 # PoE2 Craft releases
 
-Copyright (c) 2026 David Robinson. All rights reserved.
+© 2026 PoE2 Craft. All rights reserved.
 
 This public repository holds only PoE2 Craft release binaries, `latest.yml` update metadata, and data packs.
 It does not contain application source code, build scripts, or workflows.
@@ -12,7 +12,7 @@ End User License Agreement: see below. Official builds are proprietary.
 
 ## End User License Agreement
 
-Copyright (c) 2026 David Robinson. All rights reserved.
+© 2026 PoE2 Craft. All rights reserved.
 
 You may install and run an unmodified official Windows build for personal use.
 You may not copy, redistribute, modify, reverse engineer, or resell the software.
