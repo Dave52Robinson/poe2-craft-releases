@@ -2,7 +2,7 @@
   "copyright": "© 2026 PoE2 Craft. All rights reserved.",
   "packVersion": "1.0.1+20261229",
   "gameVersion": "1.0.1",
-  "generatedAt": "2026-12-29T06:19:45.093Z",
+  "generatedAt": "2026-12-29T06:34:59.680Z",
   "league": "Conquerors of Wraeclast",
   "sources": [
     "poe2wiki versions",
@@ -16,7 +16,7 @@
     "currencies": "currency-ids.json"
   },
   "notice": "Path of Exile game data belongs to Grinding Gear Games. Wiki extracts follow CC BY-NC 3.0. Maxroll titles and links are attributed and guide pages are not copied.",
-  "hash": "b4e4d67db1d9074da767875511f81b6cb692321f6618bf3e6a2c17f91eaffab1",
+  "hash": "5eb0f5bf68147715241b8ab884115cf635c7eb188967581df50c9e6dbdd6ca41",
   "uniques": [
     {
       "name": "Ab Aeterno",
@@ -220,7 +220,7 @@
     }
   ],
   "status": {
-    "checkedAt": "2026-12-29T06:19:43.831Z",
+    "checkedAt": "2026-12-29T06:34:58.390Z",
     "gameVersion": "1.0.1",
     "league": "Conquerors of Wraeclast",
     "sources": [
