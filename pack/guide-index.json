@@ -1,7 +1,7 @@
 {
   "copyright": "© 2026 PoE2 Craft. All rights reserved.",
   "meta": {
-    "generatedAt": "2026-12-30T14:21:41.241Z",
+    "generatedAt": "2026-12-31T14:34:30.502Z",
     "sources": [
       "https://maxroll.gg/poe2/sitemap.xml",
       "https://mobalytics.gg/poe-2/builds"
@@ -306,7 +306,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -335,7 +335,7 @@
           ]
         }
       },
-      "updated": "2026-12-30T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -393,7 +393,7 @@
           ]
         }
       },
-      "updated": "2026-12-27T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -596,7 +596,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -625,7 +625,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -712,7 +712,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -915,7 +915,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -973,7 +973,7 @@
           ]
         }
       },
-      "updated": "2026-12-30T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -1002,7 +1002,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -1205,7 +1205,7 @@
           ]
         }
       },
-      "updated": "2026-12-29T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -1263,7 +1263,7 @@
           ]
         }
       },
-      "updated": "2026-12-28T00:00:00.000Z",
+      "updated": "2026-12-30T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -1669,7 +1669,7 @@
           ]
         }
       },
-      "updated": "2026-12-28T00:00:00.000Z",
+      "updated": "2026-12-30T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -2191,7 +2191,7 @@
           ]
         }
       },
-      "updated": "2026-12-28T00:00:00.000Z",
+      "updated": "2026-12-31T00:00:00.000Z",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0",
       "tags": []
@@ -4680,6 +4680,93 @@
         "End Game",
         "Verified"
       ]
+    },
+    {
+      "id": "facebreaker-warrior-twink",
+      "title": "Facebreaker Warrior Twink",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/facebreaker-warrior-twink",
+      "className": "Warrior",
+      "ascendancy": "",
+      "skills": [
+        "facebreaker-warrior-twink"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      },
+      "updated": "2026-12-31T00:00:00.000Z",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0",
+      "tags": []
+    },
+    {
+      "id": "sunder-master-at-arms",
+      "title": "Sunder Master At Arms",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/sunder-master-at-arms",
+      "className": "Duelist",
+      "ascendancy": "Master At Arms",
+      "skills": [
+        "sunder-master-at-arms"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      },
+      "updated": "2026-12-30T00:00:00.000Z",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0",
+      "tags": []
+    },
+    {
+      "id": "lundaras-gale-tornado-shaman",
+      "title": "Lundaras Gale Tornado Shaman",
+      "source": "maxroll",
+      "url": "https://maxroll.gg/poe2/build-guides/lundaras-gale-tornado-shaman",
+      "className": "Druid",
+      "ascendancy": "Shaman",
+      "skills": [
+        "lundaras-gale-tornado-shaman"
+      ],
+      "priorities": [
+        "maximum Life",
+        "Cold Resistance"
+      ],
+      "slots": {
+        "default": {
+          "prefix": [
+            "maximum Life"
+          ],
+          "suffix": [
+            "Cold Resistance"
+          ]
+        }
+      },
+      "updated": "2026-12-30T00:00:00.000Z",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0",
+      "tags": []
     },
     {
       "id": "spellcaster-twink-leveling-build-guide",
