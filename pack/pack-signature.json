@@ -1,12 +1,12 @@
 {
   "payload": {
     "files": {
-      "craft-data.json": "6886e22d270bdb33a581ba207bb4c485883c73cd97e70413b9b471b8f81be82b",
-      "guide-index.json": "a06f593bf7b25686096703a0f0378645cb5ad1647d29fade5e66e0ba208b7837",
+      "craft-data.json": "e6622683fdf24a0acc0d85382e110ddbc858776f34897804ea0e0a918d544fa4",
+      "guide-index.json": "9a4ccb6ef94a1d5c84b61fc56fb6f9e2b676b6acf076e763557eeb0331f39403",
       "currency-ids.json": "2a3e98570f469ebbb409de9e79f111196523497387ee04c59f05bc1ad5eb0b26"
     },
-    "generatedAt": "2027-01-01T17:08:39.986Z"
+    "generatedAt": "2027-01-02T01:31:46.543Z"
   },
-  "signature": "zOqBbREcq5qgA_i01fVnAI4LYw4zYLy6lVi1LlYCL-kdI2FsUjhtSpVIYVdVZcBzXDhIoarjz6C4jss1nwkWAw",
+  "signature": "ZGMjultNpiNrbruQy5wyHYaJtQtJG5z6_ALFnbp4PFuD9TWdqnqY2V4h1FK_3GF14xqNBE5HZsSeUq_MTaVWDw",
   "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAjTObDhtk+EdVA6Xs/4BOMUzXra/4xPeXHMwX4tu1k9s=\n-----END PUBLIC KEY-----\n"
 }
